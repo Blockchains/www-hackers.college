@@ -1,0 +1,12 @@
+/* TEAM */
+Institution: HACKERS
+Site: https://hackers.college
+Contact: studio@hackers.college
+Location: London, United Kingdom
+
+/* SITE */
+Standards: HTML, CSS, JSON-LD
+Components: Hack Atlas, Method, Programmes, Supply, Ethics, About, FAQ, Contact
+Ethics: Authorise / Test / Improve
+Featured: File 001 — The Translation That Became a Command
+Latest: File 018 — The Contractor That Inherited the Perimeter
